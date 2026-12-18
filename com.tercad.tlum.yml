@@ -52,5 +52,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/lyskouski/app-language.git
-        tag: v0.7.3
-        commit: 'f2829f7d81c4e218359ecd5274b20b0f107f7c83'
+        tag: v0.7.5
+        commit: 'c1c52fb7f27a4f3f6f16701579574706bdd23df2'
